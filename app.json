@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "The Money Maker",
+    "slug": "money-maker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.infiniteforge.moneymaker",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      },
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "The Money Maker uses your camera to scan product barcodes for fast stock entry and checkout."
+        }
+      ]
+    ]
+  }
+}
